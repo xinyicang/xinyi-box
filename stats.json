@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-01T10:18:24.157462Z",
+  "synced_at": "2026-12-02T17:08:09.808979Z",
   "upstreams": {
     "A": {
       "repo": "707214981/tvbox-sources",
@@ -11,7 +11,7 @@
     },
     "live": {
       "repo": "xinyicang/live-sources",
-      "count": 903
+      "count": 921
     }
   }
 }
